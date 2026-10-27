@@ -35,7 +35,6 @@ Libraries extend E++’s vocabulary. They are added using human-readable syntax 
 
 -   **Python** — Runs Python code natively (not pyodide). Gated behind explicit import. Multi-line blocks preserve indentation. Standard modules work; `turtle` is prohibited.
 -   **Math / Random / Strings / Colors / Console / Time / Files / System** — Classic utilities: square roots, percentages, dice rolls, string manipulation, ANSI colors, timestamps, file I/O, system commands.
--   **Draw** — Sprite-based graphics with movement syntax. Pixel values are strings. Integrates with the Picture Book System.
 -   **Game** — Actors, collisions, game loops, window management. Studio-only.
 -   **Keyboard** — Key press detection with forgiving naming. Works in both Studio and standalone zip.
 -   **ImprovedWait / ImprovedWaitLite** — Named waits, cancellable timers, actor control. Split between Studio (full) and zip (lite).
